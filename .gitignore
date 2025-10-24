@@ -1,0 +1,19 @@
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+*.log
+
+# Archives / caches
+*.zip
+*.7z
+*.rar
+
+# If you later add tooling/build steps
+node_modules/
+dist/
+build/
+coverage/
+
+# Env files (if you add any)
+.env
