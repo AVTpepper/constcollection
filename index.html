@@ -1,0 +1,592 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Const Collection</title>
+    <!-- Add Bootstrap CSS -->
+    <link href="https://maxcdn.bootstrapcdn.com/bootstrap/4.5.2/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="assets/css/style.css">
+    <script src="assets/js/script.js" defer></script>
+    <!-- Add jQuery library -->
+    <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.5.1/jquery.min.js"></script>
+    <!-- Add Popper.js for Bootstrap dropdowns -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/popper.js/1.16.0/umd/popper.min.js"></script>
+    <!-- Add Bootstrap JS -->
+    <script src="https://maxcdn.bootstrapcdn.com/bootstrap/4.5.2/js/bootstrap.min.js"></script>
+</head>
+
+<body>
+    <!-- Navbar -->
+    <nav class="navbar navbar-expand-xl navbar-dark">
+        <a class="navbar-brand" href="#home">
+            <img src="assets/images/logo.jpg" alt="Logo" class="nav-logo">
+            Const Collection
+        </a>
+        <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#navbarNav" aria-controls="navbarNav"
+            aria-expanded="false" aria-label="Toggle navigation">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navbarNav">
+            <ul class="navbar-nav ml-auto">
+                <li class="nav-item">
+                    <a class="nav-link" href="#home">Home</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link" href="#art-philosophy">Philosophy</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link" href="#about-artist">About</a>
+                </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#gallery">Gallery</a>
+                    </li>
+                <li class="nav-item">
+                    <a class="nav-link" href="#exhibitions">Exhibitions</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link" href="#contact">Contact</a>
+                </li>
+            </ul>
+        </div>
+    </nav>
+    <!-- Hero Section -->
+    <section id="home" class="hero-section">
+        <div class="container">
+            <div class="row align-items-center">
+                <div class="col-lg-6 col-md-6 mb-4 mb-md-0">
+                    <div class="hero-image-container">
+                        <img src="assets/images/noma-2022.jpg" alt="Featured Artwork" class="hero-image">
+                    </div>
+                </div>
+                <div class="col-lg-6 col-md-6">
+                    <div class="hero-content">
+                        <h1 class="hero-title">Welcome to Const Collection</h1>
+                        <p class="hero-text">Discover contemporary art that challenges conventions and celebrates creative expression.</p>
+                        <div class="hero-buttons">
+                            <a href="#gallery" class="btn hero-btn hero-btn-primary">view art</a>
+                            <a href="#about-artist" class="btn hero-btn hero-btn-secondary">learn more</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Philosophy Section -->
+    <section id="art-philosophy" class="philosophy-section py-5">
+        <div class="container">
+            <h2 class="philosophy-title mb-5">Philosophy</h2>
+            
+            <!-- Text and Image Row -->
+            <div class="row mb-5 align-items-center">
+                <div class="col-lg-6 mb-4 mb-lg-0">
+                    <p class="philosophy-text">
+                        My work is a quiet revolutionan invitation to return to what is real, embodied, and whole. In an age of digital distortion and false mirrors, painting becomes my sacred act of resistance and restoration. I create spaces of deep seeing that honor the spiritual and ancestral richness of the feminine, and I work as a mother-artistboth witness and guardianshaping a world our daughters can inherit with dignity. Edenfield, my living metaphor and legacy, is a paradise where women are not exiled but centered; a field of color, memory, and becoming. Through figure, story, and light, I build protective spiritual filters that reveal truth, mend fragmentation, and call us back to presence. This is art for remembrance, reclamation, and the continuity of love across generations.
+                    </p>
+                </div>
+                <div class="col-lg-6">
+                    <div class="philosophy-media-container">
+                        <img src="assets/images/about-me-1.jpg" alt="Artist Portrait" class="philosophy-image">
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Quote Row -->
+            <div class="row mb-5">
+                <div class="col-lg-10 mx-auto">
+                    <blockquote class="philosophy-quote">
+                        A quiet revolution of deep seeing reclaiming the feminine, restoring truth, and gifting our daughters a world that remembers.
+                    </blockquote>
+                </div>
+            </div>
+            
+            <!-- Video Row -->
+            <div class="row">
+                <div class="col-lg-8 mx-auto">
+                    <div class="philosophy-media-container">
+                        <video class="philosophy-video auto-video" controls muted loop playsinline>
+                            <source src="assets/videos/olympia-2024-video.mp4" type="video/mp4">
+                            Your browser does not support the video tag.
+                        </video>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+    <!-- Gallery Section -->
+    <!-- Featured Artwork Section -->
+    <section id="featured-artwork" class="gallery-section">
+        <div class="container">
+            <h2 class="gallery-title text-center">Featured Artwork</h2>
+            
+            <!-- Featured Artworks -->
+            <div class="row featured-row mb-5">
+                <div class="col-md-4 mb-4">
+                    <div class="gallery-item featured" 
+                         data-title="The Birth of Venus" 
+                         data-year="2023"
+                         data-medium="Oil on Canvas"
+                         data-dimensions="48 × 36 inches"
+                         data-price="$4,500"
+                         data-description="A contemporary reinterpretation of the classical Venus narrative, exploring feminine power and emergence."
+                         data-image="assets/images/the-birth-of-venus-2023.jpg">
+                        <img src="assets/images/the-birth-of-venus-2023.jpg" alt="The Birth of Venus" class="gallery-image">
+                        <div class="gallery-overlay">
+                            <h3 class="gallery-item-title">The Birth of Venus</h3>
+                            <p class="gallery-item-year">2023</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4 mb-4">
+                    <div class="gallery-item featured"
+                         data-title="Fortuna"
+                         data-year="2024"
+                         data-medium="Oil on Canvas"
+                         data-dimensions="40 × 30 inches"
+                         data-price="$3,800"
+                         data-description="Fortune's wheel turns eternal, depicting the goddess of luck in vibrant, contemporary form."
+                         data-image="assets/images/fortuna-2024.jpg">
+                        <img src="assets/images/fortuna-2024.jpg" alt="Fortuna" class="gallery-image">
+                        <div class="gallery-overlay">
+                            <h3 class="gallery-item-title">Fortuna</h3>
+                            <p class="gallery-item-year">2024</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4 mb-4">
+                    <div class="gallery-item featured"
+                         data-title="The Three Graces"
+                         data-year="2023"
+                         data-medium="Oil on Canvas"
+                         data-dimensions="60 × 48 inches"
+                         data-price="$6,200"
+                         data-description="Three figures intertwined in beauty, charm, and creativity—a celebration of feminine unity."
+                         data-image="assets/images/the-three-graces-2023.jpg">
+                        <img src="assets/images/the-three-graces-2023.jpg" alt="The Three Graces" class="gallery-image">
+                        <div class="gallery-overlay">
+                            <h3 class="gallery-item-title">The Three Graces</h3>
+                            <p class="gallery-item-year">2023</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Gallery Section -->
+    <section id="gallery" class="section-dark" style="padding: 80px 0;">
+        <div class="container">
+            <h2 class="text-center mb-4" style="font-family: Georgia, serif; font-size: clamp(2rem, 5vw, 2.5rem); font-weight: normal; color: var(--classic-white); letter-spacing: 0.5px; margin-bottom: 3rem;">Gallery</h2>
+
+            <!-- Category Filters -->
+            <div class="gallery-filters d-flex justify-content-center flex-wrap mb-5" id="gallery-filters">
+                <button class="filter-btn active mx-2 my-1" data-filter="all">All</button>
+                <button class="filter-btn mx-2 my-1" data-filter="2024">2024</button>
+                <button class="filter-btn mx-2 my-1" data-filter="2023">2023</button>
+                <button class="filter-btn mx-2 my-1" data-filter="2022">2022</button>
+                <button class="filter-btn mx-2 my-1" data-filter="portraits">Portraits</button>
+                <button class="filter-btn mx-2 my-1" data-filter="mythology">Mythology</button>
+            </div>
+
+            <!-- Gallery Grid (Masonry Style) -->
+            <div class="gallery-grid">
+                <div class="gallery-item" data-category="2024 portraits"
+                     data-title="Zenith"
+                     data-year="2024"
+                     data-medium="Oil on Canvas"
+                     data-dimensions="36 × 24 inches"
+                     data-price="$3,200"
+                     data-description="At the peak of self-realization, a portrait of feminine strength at its zenith."
+                     data-image="assets/images/zenith-2024.jpg">
+                    <img src="assets/images/zenith-2024.jpg" alt="Zenith" class="gallery-image">
+                    <div class="gallery-overlay">
+                        <h3 class="gallery-item-title">Zenith</h3>
+                        <p class="gallery-item-year">2024</p>
+                    </div>
+                </div>
+                <div class="gallery-item" data-category="2024"
+                     data-title="The Garden Gate"
+                     data-year="2024"
+                     data-medium="Oil on Canvas"
+                     data-dimensions="30 × 40 inches"
+                     data-price="$3,500"
+                     data-description="An entrance to Edenfield—where women create their own paradise."
+                     data-image="assets/images/the-garden-gate-2024.jpg">
+                    <img src="assets/images/the-garden-gate-2024.jpg" alt="The Garden Gate" class="gallery-image">
+                    <div class="gallery-overlay">
+                        <h3 class="gallery-item-title">The Garden Gate</h3>
+                        <p class="gallery-item-year">2024</p>
+                    </div>
+                </div>
+                <div class="gallery-item" data-category="2024 portraits"
+                     data-title="Let Sleeping Girls Lie"
+                     data-year="2024"
+                     data-medium="Oil on Canvas"
+                     data-dimensions="32 × 24 inches"
+                     data-price="$2,900"
+                     data-description="In rest, there is power. A meditation on stillness and the inner world."
+                     data-image="assets/images/let-sleeping-girls-lie-2024.jpg">
+                    <img src="assets/images/let-sleeping-girls-lie-2024.jpg" alt="Let Sleeping Girls Lie" class="gallery-image">
+                    <div class="gallery-overlay">
+                        <h3 class="gallery-item-title">Let Sleeping Girls Lie</h3>
+                        <p class="gallery-item-year">2024</p>
+                    </div>
+                </div>
+                <div class="gallery-item" data-category="2023 mythology"
+                     data-title="Still Like Air I Rise"
+                     data-year="2023"
+                     data-medium="Oil on Canvas"
+                     data-dimensions="48 × 36 inches"
+                     data-price="$4,200"
+                     data-description="Inspired by Maya Angelou—rising above with grace and defiance."
+                     data-image="assets/images/still-like-air-i-rise-2023.jpg">
+                    <img src="assets/images/still-like-air-i-rise-2023.jpg" alt="Still Like Air I Rise" class="gallery-image">
+                    <div class="gallery-overlay">
+                        <h3 class="gallery-item-title">Still Like Air I Rise</h3>
+                        <p class="gallery-item-year">2023</p>
+                    </div>
+                </div>
+                <div class="gallery-item" data-category="2023"
+                     data-title="Past Future Present"
+                     data-year="2023"
+                     data-medium="Oil on Canvas"
+                     data-dimensions="30 × 30 inches"
+                     data-price="$2,800"
+                     data-description="Time collapses into a single moment of feminine consciousness."
+                     data-image="assets/images/past-future-present-2023.jpg">
+                    <img src="assets/images/past-future-present-2023.jpg" alt="Past Future Present" class="gallery-image">
+                    <div class="gallery-overlay">
+                        <h3 class="gallery-item-title">Past Future Present</h3>
+                        <p class="gallery-item-year">2023</p>
+                    </div>
+                </div>
+                <div class="gallery-item" data-category="2023"
+                     data-title="Veins"
+                     data-year="2023"
+                     data-medium="Oil on Canvas"
+                     data-dimensions="24 × 36 inches"
+                     data-price="$2,600"
+                     data-description="The life force that runs through us—connection, vulnerability, and strength intertwined."
+                     data-image="assets/images/veins-2023.jpg">
+                    <img src="assets/images/veins-2023.jpg" alt="Veins" class="gallery-image">
+                    <div class="gallery-overlay">
+                        <h3 class="gallery-item-title">Veins</h3>
+                        <p class="gallery-item-year">2023</p>
+                    </div>
+                </div>
+                <div class="gallery-item" data-category="2023 portraits"
+                     data-title="Untold Story"
+                     data-year="2023"
+                     data-medium="Oil on Canvas"
+                     data-dimensions="30 × 24 inches"
+                     data-price="$2,700"
+                     data-description="Every woman carries untold stories—this is an invitation to witness."
+                     data-image="assets/images/untold-story-2023.jpg">
+                    <img src="assets/images/untold-story-2023.jpg" alt="Untold Story" class="gallery-image">
+                    <div class="gallery-overlay">
+                        <h3 class="gallery-item-title">Untold Story</h3>
+                        <p class="gallery-item-year">2023</p>
+                    </div>
+                </div>
+                <div class="gallery-item" data-category="2023 portraits"
+                     data-title="Alone"
+                     data-year="2023"
+                     data-medium="Oil on Canvas"
+                     data-dimensions="28 × 22 inches"
+                     data-price="$2,400"
+                     data-description="Solitude as sacred space—a woman's relationship with herself."
+                     data-image="assets/images/alone-2023.jpg">
+                    <img src="assets/images/alone-2023.jpg" alt="Alone" class="gallery-image">
+                    <div class="gallery-overlay">
+                        <h3 class="gallery-item-title">Alone</h3>
+                        <p class="gallery-item-year">2023</p>
+                    </div>
+                </div>
+                <div class="gallery-item" data-category="2022 portraits mythology"
+                     data-title="Lilith I"
+                     data-year="2022"
+                     data-medium="Oil on Canvas"
+                     data-dimensions="40 × 30 inches"
+                     data-price="$3,400"
+                     data-description="The first woman who refused to submit—reclaiming Lilith as symbol of autonomy."
+                     data-image="assets/images/lilith-I-2022.jpg">
+                    <img src="assets/images/lilith-I-2022.jpg" alt="Lilith I" class="gallery-image">
+                    <div class="gallery-overlay">
+                        <h3 class="gallery-item-title">Lilith I</h3>
+                        <p class="gallery-item-year">2022</p>
+                    </div>
+                </div>
+                <div class="gallery-item" data-category="2022"
+                     data-title="Sofie's Well"
+                     data-year="2022"
+                     data-medium="Oil on Canvas"
+                     data-dimensions="36 × 36 inches"
+                     data-price="$3,100"
+                     data-description="Drawing from the depths—a well of wisdom and memory."
+                     data-image="assets/images/sofies-well-2022.jpg">
+                    <img src="assets/images/sofies-well-2022.jpg" alt="Sofie's Well" class="gallery-image">
+                    <div class="gallery-overlay">
+                        <h3 class="gallery-item-title">Sofie's Well</h3>
+                        <p class="gallery-item-year">2022</p>
+                    </div>
+                </div>
+                <div class="gallery-item" data-category="2022 portraits"
+                     data-title="Shumba"
+                     data-year="2022"
+                     data-medium="Oil on Canvas"
+                     data-dimensions="32 × 24 inches"
+                     data-price="$2,800"
+                     data-description="Strength and grace embodied—a portrait of quiet power."
+                     data-image="assets/images/shumba-2022.jpg">
+                    <img src="assets/images/shumba-2022.jpg" alt="Shumba" class="gallery-image">
+                    <div class="gallery-overlay">
+                        <h3 class="gallery-item-title">Shumba</h3>
+                        <p class="gallery-item-year">2022</p>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Pagination Controls -->
+            <div class="pagination-container">
+                <button class="pagination-btn pagination-prev" id="prevPage" disabled>‹ Previous</button>
+                <div class="pagination-info">
+                    <span id="pageInfo">Page 1</span>
+                </div>
+                <button class="pagination-btn pagination-next" id="nextPage">Next ›</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Exhibitions Section -->
+    <section id="exhibitions" class="py-5" style="background-color: var(--classic-cream);">
+        <div class="container">
+            <h2 class="text-center mb-5" style="font-family: Georgia, serif; font-size: clamp(2rem, 5vw, 2.5rem); font-weight: normal; color: var(--classic-black); letter-spacing: 0.5px;">Exhibitions</h2>
+
+            <!-- Upcoming Event (Prominent) -->
+            <div class="card shadow-sm mb-5 bg-white text-dark">
+                <div class="row no-gutters align-items-center">
+                    <div class="col-md-4">
+                        <img src="assets/images/exhibition-3.jpg" class="img-fluid w-100 h-100" alt="Evening Garden Exhibition 2025 — official poster" style="object-fit: cover; min-height: 280px; border-radius: 8px 0 0 8px;">
+                    </div>
+                    <div class="col-md-8">
+                        <div class="card-body p-4">
+                            <h3 class="card-title mb-2" style="color: var(--accent-gold); font-size: 1.8rem;">Evening Garden Exhibition 2025</h3>
+                            <p class="text-muted mb-2" style="font-size: 1.1rem;">May 17, 2025 — Edenfield Studio, 7pm</p>
+                            <p class="card-text mb-3">Experience a night in the garden with new works, live music, and creative community. RSVP to reserve your place. Full event details and program below.</p>
+                            <div class="d-flex flex-wrap gap-2">
+                                <a href="#contact" class="btn mr-2 mb-2" style="background: var(--accent-gold); border-color: var(--accent-gold); color: var(--classic-white);" aria-label="Contact us about Evening Garden Exhibition 2025">RSVP / Contact</a>
+                                <a href="assets/images/exhibition-3.jpg" target="_blank" rel="noopener" class="btn btn-outline-secondary mb-2">View Poster</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Event Recap Video -->
+            <div class="row mb-5">
+                <div class="col-lg-8 mx-auto">
+                    <div class="embed-responsive embed-responsive-16by9" style="border-radius: 8px; box-shadow: 0 4px 16px rgba(0,0,0,0.18); background: #000;">
+                        <video class="embed-responsive-item auto-video" controls muted playsinline preload="metadata">
+                            <source src="assets/videos/exhibition-video-1.mp4" type="video/mp4">
+                            Your browser does not support the video tag.
+                        </video>
+                    </div>
+                    <p class="text-center text-muted mt-2">Recap video from last year's event</p>
+                </div>
+            </div>
+
+            <!-- Past Exhibitions -->
+            <div class="card shadow-sm p-4 bg-white text-dark" style="border-radius: 12px;">
+                <h3 class="mb-4" style="color: var(--accent-gold); font-size: 1.5rem;">Past Exhibitions</h3>
+                <div class="row">
+                    <div class="col-md-4 mb-3 text-center">
+                        <img src="assets/images/exhibition-1.png" alt="Past exhibition poster 1" class="img-fluid mb-2" style="max-width: 200px; border-radius: 6px; box-shadow: 0 2px 8px rgba(0,0,0,0.12); border: 1px solid var(--accent-gold);">
+                        <div class="small font-weight-bold">Selected Works Showcase</div>
+                        <a href="assets/images/exhibition-1.png" target="_blank" rel="noopener" class="btn btn-sm btn-outline-secondary mt-2">View Poster</a>
+                    </div>
+                    <div class="col-md-4 mb-3 text-center">
+                        <img src="assets/images/exhibition-2.png" alt="Past exhibition poster 2" class="img-fluid mb-2" style="max-width: 200px; border-radius: 6px; box-shadow: 0 2px 8px rgba(0,0,0,0.12); border: 1px solid var(--accent-gold);">
+                        <div class="small font-weight-bold">Studio Salon</div>
+                        <a href="assets/images/exhibition-2.png" target="_blank" rel="noopener" class="btn btn-sm btn-outline-secondary mt-2">View Poster</a>
+                    </div>
+                    <div class="col-md-4 mb-3 text-center">
+                        <img src="assets/images/exhibition-4.jpg" alt="Past exhibition poster 3" class="img-fluid mb-2" style="max-width: 200px; border-radius: 6px; box-shadow: 0 2px 8px rgba(0,0,0,0.12); border: 1px solid var(--accent-gold);">
+                        <div class="small font-weight-bold">Gallery Night</div>
+                        <a href="assets/images/exhibition-4.jpg" target="_blank" rel="noopener" class="btn btn-sm btn-outline-secondary mt-2">View Poster</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Artist Section -->
+    <section id="about-artist" class="section-dark" style="padding: 80px 0;">
+        <div class="container">
+            <h2 class="text-center mb-5" style="font-family: Georgia, serif; font-size: clamp(2rem, 5vw, 2.5rem); font-weight: normal; color: var(--classic-white); letter-spacing: 0.5px;">About the Artist</h2>
+            
+            <div class="row align-items-center mb-5">
+                <div class="col-lg-5 mb-4 mb-lg-0">
+                    <div class="about-profile">
+                        <img src="assets/images/about-me-2.jpg" alt="Artist portrait">
+                    </div>
+                </div>
+                <div class="col-lg-7">
+                    <div class="pl-lg-4">
+                        <h3 class="mb-4" style="font-family: Georgia, serif; font-size: clamp(1.5rem, 3vw, 2rem); font-weight: normal; color: var(--accent-gold); letter-spacing: 0.5px;">Constance [Last Name]</h3>
+                        <p style="font-family: Georgia, serif; font-size: clamp(1rem, 2vw, 1.1rem); color: var(--classic-beige); line-height: 1.9; margin-bottom: 1.5rem;">
+                            Constance is a contemporary artist whose work explores themes of feminine power, memory, and the reclamation of narrative. Working primarily in oil on canvas, she creates layered compositions that serve as both personal reflection and cultural commentary.
+                        </p>
+                        <p style="font-family: Georgia, serif; font-size: clamp(1rem, 2vw, 1.1rem); color: var(--classic-beige); line-height: 1.9; margin-bottom: 1.5rem;">
+                            Born and raised in [Location], Constance's artistic journey began [brief background]. Her work draws inspiration from classical mythology, reimagining ancient stories through a modern lens that centers women's experiences and agency.
+                        </p>
+                        <p style="font-family: Georgia, serif; font-size: clamp(1rem, 2vw, 1.1rem); color: var(--classic-beige); line-height: 1.9; margin-bottom: 0;">
+                            As a mother-artist working from her studio, Edenfield, Constance creates art that serves as a spiritual filter—revealing truth, mending fragmentation, and calling viewers back to presence and authentic connection.
+                        </p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="row">
+                <div class="col-lg-10 mx-auto">
+                    <div class="row">
+                        <div class="col-md-6 mb-4">
+                            <div class="p-4" style="background: rgba(184, 147, 94, 0.1); border-left: 4px solid var(--accent-gold);">
+                                <h4 class="mb-3" style="font-family: Georgia, serif; font-size: 1.3rem; color: var(--accent-gold); font-weight: normal;">Education & Training</h4>
+                                <ul style="color: var(--classic-beige); line-height: 1.8; font-size: 1rem;">
+                                    <li>[Degree/Program], [Institution], [Year]</li>
+                                    <li>[Workshop/Training], [Year]</li>
+                                    <li>[Additional Education]</li>
+                                </ul>
+                            </div>
+                        </div>
+                        <div class="col-md-6 mb-4">
+                            <div class="p-4" style="background: rgba(184, 147, 94, 0.1); border-left: 4px solid var(--accent-gold);">
+                                <h4 class="mb-3" style="font-family: Georgia, serif; font-size: 1.3rem; color: var(--accent-gold); font-weight: normal;">Exhibitions & Recognition</h4>
+                                <ul style="color: var(--classic-beige); line-height: 1.8; font-size: 1rem;">
+                                    <li>[Exhibition Name], [Venue], [Year]</li>
+                                    <li>[Award/Recognition], [Year]</li>
+                                    <li>[Featured Publication/Press]</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="py-5">
+        <div class="container">
+            <h2 class="text-center mb-5" style="font-family: Georgia, serif; font-size: 2.5rem; color: var(--classic-black);">Get in Touch</h2>
+            <div class="row">
+                <div class="col-lg-6 mb-4">
+                    <h3 class="mb-3" style="color: var(--accent-gold); font-size: 1.5rem;">Contact Information</h3>
+                    <p style="font-size: 1.1rem; line-height: 1.8;">
+                        For inquiries about artwork, commissions, exhibitions, or studio visits, please reach out using the form or contact details below.
+                    </p>
+                    <div class="mt-4">
+                        <p class="mb-2"><strong>Email:</strong> <a href="mailto:info@constcollection.com" style="color: var(--accent-gold);">info@constcollection.com</a></p>
+                        <p class="mb-2"><strong>Studio:</strong> Edenfield Studio</p>
+                        <p class="mb-2"><strong>Hours:</strong> By appointment only</p>
+                    </div>
+                    <div class="mt-4">
+                        <h4 class="mb-3" style="color: var(--accent-gold); font-size: 1.2rem;">Follow</h4>
+                        <a href="#" class="mr-3" style="color: var(--classic-charcoal); font-size: 1.5rem;"><i class="fab fa-instagram"></i> Instagram</a>
+                        <a href="#" style="color: var(--classic-charcoal); font-size: 1.5rem;"><i class="fab fa-facebook"></i> Facebook</a>
+                    </div>
+                </div>
+                <div class="col-lg-6">
+                    <form class="contact-form" style="background: var(--classic-white); padding: 2rem; border-radius: 8px; box-shadow: 0 4px 16px rgba(0,0,0,0.08);">
+                        <div class="form-group">
+                            <label for="name" style="font-weight: 600;">Name</label>
+                            <input type="text" class="form-control" id="name" placeholder="Your name" required style="border: 1px solid var(--classic-taupe); padding: 0.75rem;">
+                        </div>
+                        <div class="form-group">
+                            <label for="email" style="font-weight: 600;">Email</label>
+                            <input type="email" class="form-control" id="email" placeholder="your@email.com" required style="border: 1px solid var(--classic-taupe); padding: 0.75rem;">
+                        </div>
+                        <div class="form-group">
+                            <label for="subject" style="font-weight: 600;">Subject</label>
+                            <select class="form-control" id="subject" style="border: 1px solid var(--classic-taupe); padding: 0.75rem; height: auto; line-height: 1.5;">
+                                <option>General Inquiry</option>
+                                <option>Purchase Inquiry</option>
+                                <option>Commission Request</option>
+                                <option>Exhibition RSVP</option>
+                                <option>Studio Visit</option>
+                            </select>
+                        </div>
+                        <div class="form-group">
+                            <label for="message" style="font-weight: 600;">Message</label>
+                            <textarea class="form-control" id="message" rows="5" placeholder="Your message..." required style="border: 1px solid var(--classic-taupe); padding: 0.75rem;"></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-block" style="background: var(--accent-gold); border-color: var(--accent-gold); color: var(--classic-white); padding: 0.75rem; font-size: 1.1rem; font-family: Georgia, serif;">Send Message</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="section-dark py-4">
+        <div class="container">
+            <div class="row">
+                <div class="col-md-6 mb-3 mb-md-0">
+                    <h5 style="color: var(--accent-gold); font-family: Georgia, serif;">Const Collection</h5>
+                    <p class="mb-2" style="font-size: 0.95rem;">Contemporary art celebrating feminine power, memory, and becoming.</p>
+                    <p class="mb-0" style="font-size: 0.9rem;">&copy; 2025 Const Collection. All rights reserved.</p>
+                </div>
+                <div class="col-md-3 mb-3 mb-md-0">
+                    <h6 style="color: var(--accent-gold); font-family: Georgia, serif;">Quick Links</h6>
+                    <ul class="list-unstyled" style="font-size: 0.95rem;">
+                        <li><a href="#home" style="color: var(--classic-cream);">Home</a></li>
+                        <li><a href="#art-philosophy" style="color: var(--classic-cream);">Philosophy</a></li>
+                        <li><a href="#gallery" style="color: var(--classic-cream);">Gallery</a></li>
+                        <li><a href="#exhibitions" style="color: var(--classic-cream);">Exhibitions</a></li>
+                        <li><a href="#contact" style="color: var(--classic-cream);">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="col-md-3">
+                    <h6 style="color: var(--accent-gold); font-family: Georgia, serif;">Connect</h6>
+                    <ul class="list-unstyled" style="font-size: 0.95rem;">
+                        <li><a href="#" style="color: var(--classic-cream);">Instagram</a></li>
+                        <li><a href="#" style="color: var(--classic-cream);">Facebook</a></li>
+                        <li><a href="mailto:info@constcollection.com" style="color: var(--classic-cream);">Email</a></li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Artwork Lightbox Modal -->
+    <div id="artworkModal" class="artwork-modal">
+        <button class="modal-close" aria-label="Close modal">&times;</button>
+        <button class="modal-nav modal-prev" aria-label="Previous artwork">‹</button>
+        <button class="modal-nav modal-next" aria-label="Next artwork">›</button>
+        
+        <div class="modal-content-wrapper">
+            <div class="modal-image-container">
+                <img id="modalImage" src="" alt="" class="modal-image">
+            </div>
+            
+            <div class="modal-details">
+                <h2 id="modalTitle" class="modal-title"></h2>
+                <p id="modalYear" class="modal-year"></p>
+                <div id="modalInfo" class="modal-info">
+                    <p><strong>Medium:</strong> <span id="modalMedium"></span></p>
+                    <p><strong>Dimensions:</strong> <span id="modalDimensions"></span></p>
+                    <p><strong>Price:</strong> <span id="modalPrice"></span></p>
+                </div>
+                <p id="modalDescription" class="modal-description"></p>
+                <button class="modal-inquire-btn">Inquire to Purchase</button>
+            </div>
+        </div>
+    </div>
+
+</body>
+
+</html>
