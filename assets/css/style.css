@@ -245,6 +245,12 @@ section[id] {
   text-decoration: none;
 }
 
+/* Social media icons hover effects */
+.hero-content a[title]:hover,
+.contact-form + div a:hover {
+  color: var(--accent-gold) !important;
+}
+
 /* Philosophy Section */
 .philosophy-section {
   background-color: var(--classic-charcoal);
